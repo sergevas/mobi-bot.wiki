@@ -1,3 +1,3 @@
 # The DIY mobile bot software
 
-[Admin Commands Log](wiki:AdminCommandsLog)
+[Admin Commands Log](AdminCommandsLog)
